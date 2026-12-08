@@ -1,0 +1,65 @@
+id,дата,етап,дані,модель,параметри,метрика,значення,std,"час, с",висновок
+1,2026-12-04,підбір,"EdNet dev, ознаки: real",Isolation Forest,"{'n_estimators': 100, 'max_samples': 'auto', 'max_features': 0.5}",PR-AUC,0.5512,0.057,1.6,
+2,2026-12-04,підбір,"EdNet dev, ознаки: real",Isolation Forest,"{'n_estimators': 100, 'max_samples': 'auto', 'max_features': 1.0}",PR-AUC,0.541,0.0459,1.55,
+3,2026-12-04,підбір,"EdNet dev, ознаки: real",Isolation Forest,"{'n_estimators': 100, 'max_samples': 0.5, 'max_features': 0.5}",PR-AUC,0.5708,0.0483,1.56,
+4,2026-12-04,підбір,"EdNet dev, ознаки: real",Isolation Forest,"{'n_estimators': 100, 'max_samples': 0.5, 'max_features': 1.0}",PR-AUC,0.5571,0.0443,1.59,
+5,2026-12-04,підбір,"EdNet dev, ознаки: real",Isolation Forest,"{'n_estimators': 300, 'max_samples': 'auto', 'max_features': 0.5}",PR-AUC,0.5513,0.0412,5.71,
+6,2026-12-04,підбір,"EdNet dev, ознаки: real",Isolation Forest,"{'n_estimators': 300, 'max_samples': 'auto', 'max_features': 1.0}",PR-AUC,0.556,0.043,5.59,
+7,2026-12-04,підбір,"EdNet dev, ознаки: real",Isolation Forest,"{'n_estimators': 300, 'max_samples': 0.5, 'max_features': 0.5}",PR-AUC,0.5733,0.0457,5.27,
+8,2026-12-04,підбір,"EdNet dev, ознаки: real",Isolation Forest,"{'n_estimators': 300, 'max_samples': 0.5, 'max_features': 1.0}",PR-AUC,0.5673,0.048,6.53,
+9,2026-12-04,підбір,"EdNet dev, ознаки: real",LOF,n_neighbors=10,PR-AUC,0.5101,0.0715,0.05,
+10,2026-12-04,підбір,"EdNet dev, ознаки: real",LOF,n_neighbors=20,PR-AUC,0.55,0.0698,0.05,
+11,2026-12-04,підбір,"EdNet dev, ознаки: real",LOF,n_neighbors=35,PR-AUC,0.5622,0.0707,0.05,
+12,2026-12-04,підбір,"EdNet dev, ознаки: real",LOF,n_neighbors=50,PR-AUC,0.5662,0.0673,0.06,
+13,2026-12-04,підбір,"EdNet dev, ознаки: real",Ансамбль,w(z-score)=0.3,PR-AUC,0.555,0.0524,4.68,
+14,2026-12-04,підбір,"EdNet dev, ознаки: real",Ансамбль,w(z-score)=0.5,PR-AUC,0.5381,0.058,4.91,
+15,2026-12-04,підбір,"EdNet dev, ознаки: real",Ансамбль,w(z-score)=0.7,PR-AUC,0.5216,0.066,6.32,
+16,2026-12-04,підбір,"EdNet dev, ознаки: real",Ансамбль,усі ознаки,PR-AUC,0.555,0.0524,,
+17,2026-12-04,підбір,"EdNet dev, ознаки: real",Ансамбль,"без guttman_errors, change_rate, max_time_ratio",PR-AUC,0.5288,0.0593,,вилучення не допомагає
+18,2026-12-04,підбір,"EdNet dev, ознаки: all",Isolation Forest,"{'n_estimators': 100, 'max_samples': 'auto', 'max_features': 0.5}",PR-AUC,0.7653,0.0372,2.62,
+19,2026-12-04,підбір,"EdNet dev, ознаки: all",Isolation Forest,"{'n_estimators': 100, 'max_samples': 'auto', 'max_features': 1.0}",PR-AUC,0.7533,0.0294,2.12,
+20,2026-12-04,підбір,"EdNet dev, ознаки: all",Isolation Forest,"{'n_estimators': 100, 'max_samples': 0.5, 'max_features': 0.5}",PR-AUC,0.7757,0.0348,1.6,
+21,2026-12-04,підбір,"EdNet dev, ознаки: all",Isolation Forest,"{'n_estimators': 100, 'max_samples': 0.5, 'max_features': 1.0}",PR-AUC,0.7762,0.0432,1.65,
+22,2026-12-04,підбір,"EdNet dev, ознаки: all",Isolation Forest,"{'n_estimators': 300, 'max_samples': 'auto', 'max_features': 0.5}",PR-AUC,0.7676,0.0351,4.9,
+23,2026-12-04,підбір,"EdNet dev, ознаки: all",Isolation Forest,"{'n_estimators': 300, 'max_samples': 'auto', 'max_features': 1.0}",PR-AUC,0.767,0.0343,6.66,
+24,2026-12-04,підбір,"EdNet dev, ознаки: all",Isolation Forest,"{'n_estimators': 300, 'max_samples': 0.5, 'max_features': 0.5}",PR-AUC,0.7812,0.0388,4.83,
+25,2026-12-04,підбір,"EdNet dev, ознаки: all",Isolation Forest,"{'n_estimators': 300, 'max_samples': 0.5, 'max_features': 1.0}",PR-AUC,0.7811,0.042,4.88,
+26,2026-12-04,підбір,"EdNet dev, ознаки: all",LOF,n_neighbors=10,PR-AUC,0.557,0.0632,0.07,
+27,2026-12-04,підбір,"EdNet dev, ознаки: all",LOF,n_neighbors=20,PR-AUC,0.6483,0.0232,0.07,
+28,2026-12-04,підбір,"EdNet dev, ознаки: all",LOF,n_neighbors=35,PR-AUC,0.7997,0.0368,0.08,
+29,2026-12-04,підбір,"EdNet dev, ознаки: all",LOF,n_neighbors=50,PR-AUC,0.8664,0.0382,0.08,
+30,2026-12-04,підбір,"EdNet dev, ознаки: all",Ансамбль,w(z-score)=0.3,PR-AUC,0.8128,0.0487,6.52,
+31,2026-12-04,підбір,"EdNet dev, ознаки: all",Ансамбль,w(z-score)=0.5,PR-AUC,0.8138,0.0528,4.89,
+32,2026-12-04,підбір,"EdNet dev, ознаки: all",Ансамбль,w(z-score)=0.7,PR-AUC,0.8086,0.0517,6.55,
+33,2026-12-04,підбір,"EdNet dev, ознаки: all",Ансамбль,усі ознаки,PR-AUC,0.8138,0.0528,,
+34,2026-12-04,підбір,"EdNet dev, ознаки: all",Ансамбль,"без guttman_errors, change_rate, max_time_ratio",PR-AUC,0.8108,0.0558,,вилучення не допомагає
+35,2026-12-04,тест,"EdNet test, ознаки: real",Dummy (випадковий),фінальні параметри,PR-AUC,0.1285,,,95% ДІ [0.115; 0.146]
+36,2026-12-04,тест,"EdNet test, ознаки: real",Правила (без ML),фінальні параметри,PR-AUC,0.3722,,,95% ДІ [0.329; 0.416]
+37,2026-12-04,тест,"EdNet test, ознаки: real",Robust z-score,фінальні параметри,PR-AUC,0.363,,,95% ДІ [0.317; 0.410]
+38,2026-12-04,тест,"EdNet test, ознаки: real",Isolation Forest,фінальні параметри,PR-AUC,0.4352,,,95% ДІ [0.386; 0.489]
+39,2026-12-04,тест,"EdNet test, ознаки: real",LOF,фінальні параметри,PR-AUC,0.4479,,,95% ДІ [0.397; 0.500]
+40,2026-12-04,тест,"EdNet test, ознаки: real",Автоенкодер,фінальні параметри,PR-AUC,0.3766,,,95% ДІ [0.331; 0.426]
+41,2026-12-04,тест,"EdNet test, ознаки: real",Ансамбль (z-score + IF),фінальні параметри,PR-AUC,0.4212,,,95% ДІ [0.376; 0.470]
+42,2026-12-04,тест,"EdNet test, ознаки: all",Dummy (випадковий),фінальні параметри,PR-AUC,0.1285,,,95% ДІ [0.115; 0.146]
+43,2026-12-04,тест,"EdNet test, ознаки: all",Правила (без ML),фінальні параметри,PR-AUC,0.6179,,,95% ДІ [0.575; 0.660]
+44,2026-12-04,тест,"EdNet test, ознаки: all",Robust z-score,фінальні параметри,PR-AUC,0.7632,,,95% ДІ [0.728; 0.796]
+45,2026-12-04,тест,"EdNet test, ознаки: all",Isolation Forest,фінальні параметри,PR-AUC,0.6753,,,95% ДІ [0.628; 0.727]
+46,2026-12-04,тест,"EdNet test, ознаки: all",LOF,фінальні параметри,PR-AUC,0.7987,,,95% ДІ [0.760; 0.834]
+47,2026-12-04,тест,"EdNet test, ознаки: all",Автоенкодер,фінальні параметри,PR-AUC,0.4837,,,95% ДІ [0.438; 0.534]
+48,2026-12-04,тест,"EdNet test, ознаки: all",Ансамбль (z-score + IF),фінальні параметри,PR-AUC,0.76,,,95% ДІ [0.717; 0.798]
+49,2026-12-04,підбір,EdNet dev,"DBSCAN, IDF-Jaccard",eps=0.45,F1,0.8647,,,"precision 1.00, recall 0.78"
+50,2026-12-04,підбір,EdNet dev,"DBSCAN, IDF-Jaccard + ≥2 спільні помилки",eps=0.45,F1,0.8647,,,"precision 1.00, recall 0.78"
+51,2026-12-04,підбір,EdNet dev,"DBSCAN, Jaccard",eps=0.35,F1,0.747,,,"precision 1.00, recall 0.63"
+52,2026-12-04,підбір,EdNet dev,Правило: ≥k спільних помилок,k=15,F1,0.1819,,,"precision 0.22, recall 0.17"
+53,2026-12-04,тест,EdNet test,"Правило (≥k спільних помилок, без ML)",параметри з dev,F1,0.2035,,,95% ДІ [0.124; 0.298]
+54,2026-12-04,тест,EdNet test,"DBSCAN, IDF-Jaccard",параметри з dev,F1,0.8701,,,95% ДІ [0.825; 0.910]
+55,2026-12-04,тест,EdNet test,"DBSCAN, IDF-Jaccard + ≥2 спільні помилки",параметри з dev,F1,0.8701,,,95% ДІ [0.822; 0.915]
+56,2026-12-04,тест,EdNet test,"DBSCAN, Jaccard",параметри з dev,F1,0.8553,,,95% ДІ [0.792; 0.907]
+57,2026-12-04,тест,SciEntsBank test,Dummy (випадковий),поріг недосяжний,PR-AUC,0.0562,,,"95% ДІ [0.054; 0.059]; P=nan, R=0.00"
+58,2026-12-04,тест,SciEntsBank test,"Точний збіг (правило, без ML)",поріг=1.000,PR-AUC,0.1439,,,"95% ДІ [0.127; 0.159]; P=0.99, R=0.09"
+59,2026-12-04,тест,SciEntsBank test,3-gram containment,поріг недосяжний,PR-AUC,0.656,,,"95% ДІ [0.592; 0.718]; P=nan, R=0.00"
+60,2026-12-04,тест,SciEntsBank test,TF-IDF (слова),поріг=0.576,PR-AUC,0.8672,,,"95% ДІ [0.828; 0.899]; P=0.88, R=0.67"
+61,2026-12-04,тест,SciEntsBank test,TF-IDF (символи 3-5),поріг=0.954,PR-AUC,0.7356,,,"95% ДІ [0.681; 0.788]; P=0.89, R=0.05"
+62,2026-12-04,тест,SciEntsBank test,Ембедінги (MiniLM multilingual),поріг=0.973,PR-AUC,0.6417,,,"95% ДІ [0.586; 0.695]; P=0.89, R=0.23"
+63,2026-12-04,тест,SciEntsBank test,Ембедінги (lang-uk mpnet),поріг=0.975,PR-AUC,0.7044,,,"95% ДІ [0.633; 0.771]; P=0.90, R=0.26"
+64,2026-12-04,тест,SciEntsBank test,Гібрид (LogReg),поріг=0.663,PR-AUC,0.8772,,,"95% ДІ [0.841; 0.908]; P=0.88, R=0.71"
